@@ -1,0 +1,6 @@
+@ScrumPoker.Api_HostAddress = http://localhost:5241
+
+GET {{ScrumPoker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

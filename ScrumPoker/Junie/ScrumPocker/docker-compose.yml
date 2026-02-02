@@ -1,0 +1,25 @@
+services:
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+
+  api:
+    build:
+      context: .
+      dockerfile: ScrumPoker.Api/Dockerfile
+    ports:
+      - "5244:8080"
+    environment:
+      - ConnectionStrings__Redis=redis:6379
+    depends_on:
+      - redis
+
+  ui:
+    build:
+      context: ./scrum-poker-ui
+      dockerfile: Dockerfile
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
