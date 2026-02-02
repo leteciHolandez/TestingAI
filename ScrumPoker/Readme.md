@@ -1,3 +1,10 @@
+This was the input to AI agents:
+
+
+
+
+
+
 I want to create end to end app for scrum poker:
 
 Requirements:
